@@ -1,2 +1,4 @@
-# VideoDL-PWA
-VideoDL Web Edition for iPhone, iPad, Android
+# VideoDL PWA 1.1.0 public beta
+Ubuntu 22.04, single worker. No login. Public access is experimental; use only authorized media. 100 MB file limit, one download worker, five active jobs, six POST requests/minute/IP, one-hour file retention. Job IDs are bearer links; do not share them. Limits are best effort, not hard bandwidth or processing time guarantees. Server-side extractor redirects and DNS require additional outbound network isolation before unrestricted public deployment. Use a restricted beta until reviewed. Data-center IPs may be rejected by media platforms.
+
+Upload contents (not enclosing folder) to GitHub. On VPS clone into /opt/videodl/app, install requirements into existing /opt/videodl/.venv. Create dedicated videodl system user and writable downloads folder. Install service file and test localhost before editing existing Certbot Nginx configuration. Preserve SSL blocks. Do not expose port 8000. Configure outbound firewall isolation and monitor disk/bandwidth before public launch.
